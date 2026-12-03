@@ -1,0 +1,14 @@
+# Local configuration
+config/database.php
+
+# Uploaded student documents
+uploads/*
+
+# Keep the upload protection file
+!uploads/.htaccess
+
+# Temporary and backup files
+*.log
+*.tmp
+*.bak
+CampusPrint_Backup/

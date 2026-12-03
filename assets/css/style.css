@@ -1,0 +1,107 @@
+/* GENERAL STYLING */
+body {
+    font-family: Arial, sans-serif;
+    color: #263445;
+    margin: 0;
+}
+
+
+/* NAVIGATION BAR */
+.custom-navbar {
+    background-color: #102d50;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 23px;
+}
+
+.nav-link {
+    margin-left: 12px;
+}
+
+
+/* HERO SECTION */
+.hero-section {
+    background: linear-gradient(135deg, #102d50, #245b89);
+    color: white;
+    padding: 100px 0;
+    min-height: 480px;
+}
+
+.hero-section h1 {
+    line-height: 1.2;
+}
+
+.hero-icon {
+    font-size: 130px;
+    color: #ffc107;
+}
+
+
+/* SERVICES SECTION */
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.service-icon {
+    font-size: 50px;
+    color: #245b89;
+}
+
+
+/* HOW IT WORKS */
+.how-section {
+    background-color: #f3f6fa;
+}
+
+.step-number {
+    background-color: #102d50;
+    color: white;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin: auto;
+}
+
+
+/* FOOTER */
+.footer {
+    background-color: #102d50;
+    color: white;
+    padding: 35px 0;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 65px 0;
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
+    }
+
+    .hero-icon {
+        font-size: 100px;
+    }
+
+}

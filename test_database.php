@@ -1,0 +1,9 @@
+<?php
+
+require_once "config/database.php";
+
+echo "<h1>Database Connection Successful!</h1>";
+
+echo "<p>PHP is successfully connected to MySQL.</p>";
+
+?>
